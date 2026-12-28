@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://muse.ai/files/1598783549973898/2490108715062612/zmbnf6e6eqgj05jmifa44eq7/ShopManagement.apk",
+  "apkUrl": "https://muse.ai/files/1598783549973898/1787952052745783/ymf2ec3yvq7mrdhms1q2it0n/ShopManagement.apk",
   "notes": {
-    "en": "New update: separate shops with their own data, new app icon, voice search inside the search bar.",
-    "fa": "به‌روزرسانی جدید: دوکان‌های جداگانه با معلومات خودشان، آیکون جدید برنامه، جستجوی صوتی در نوار جستجو.",
-    "ps": "نوی اپډیټ: جلا جلا دوکانونه له خپلو معلوماتو سره، د اپ نوی آیکون، په لټون کې غږیز لټون."
+    "en": "New update: Sarai Shahzada currency rates, zakat calculator, supplier WhatsApp order, each shop type with its own features, organized pages.",
+    "fa": "به‌روزرسانی جدید: نرخ‌های سرای شهزاده، حساب زکات، سفارش واتساپ عرضه‌کننده، هر نوع دوکان با ویژگی‌های خودش، صفحه‌های منظم.",
+    "ps": "نوی اپډیټ: د سرای شهزاده اسعار، د زکات حساب، د عرضه‌کوونکي واټساپ فرمایش، هر دوکان خپل شیان، منظمې پاڼې."
   },
-  "version": "1.0.5",
-  "versionCode": 6
+  "version": "1.0.6",
+  "versionCode": 7
 }
