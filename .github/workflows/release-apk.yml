@@ -2,6 +2,9 @@ name: Publish APK release
 on:
   push:
     branches: [main]
+    paths:
+      - release-source.json
+      - .github/workflows/release-apk.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,12 +17,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -e
-          if gh release view v1.0.7 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            echo "Release v1.0.7 already exists"
+          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/release-source.json" -o release-source.json
+          VERSION=$(python3 -c "import json;print(json.load(open('release-source.json'))['version'])")
+          APK_URL=$(python3 -c "import json;print(json.load(open('release-source.json'))['apkUrl'])")
+          ASSET="ShopManagement-$VERSION.apk"
+          if gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release v$VERSION already exists"
             exit 0
           fi
-          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/update.json" -o update.json
-          APK_URL=$(python3 -c "import json;print(json.load(open('update.json'))['apkUrl'])")
-          curl -fL "$APK_URL" -o ShopManagement-1.0.7.apk
-          ls -lh ShopManagement-1.0.7.apk
-          gh release create v1.0.7 ShopManagement-1.0.7.apk --repo "$GITHUB_REPOSITORY" --title "Shop Management 1.0.7" --notes "Shop Management app update 1.0.7 by Mohammadullah Mohammadi."
+          curl -fL "$APK_URL" -o "$ASSET"
+          ls -lh "$ASSET"
+          gh release create "v$VERSION" "$ASSET" --repo "$GITHUB_REPOSITORY" --title "Shop Management $VERSION" --notes "Shop Management app update $VERSION by Mohammadullah Mohammadi."
