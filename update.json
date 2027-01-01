@@ -1,1 +1,62 @@
-{"version": "1.0.18", "versionCode": 19, "apkUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.18/ShopManagement-1.0.18.apk", "apkSha256": "85c36eb3cdc53981ece26dd9906a8b358f300bf2d66633bc7f82754188af705b", "apkSize": 70601434, "patchUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.17-to-1.0.18/ShopManagement-1.0.17-to-1.0.18.apk", "patchFromVersionCode": 18, "patchSize": 2200654, "patches": [{"fromVersionCode": 18, "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.17-to-1.0.18/ShopManagement-1.0.17-to-1.0.18.apk", "size": 2200654}, {"fromVersionCode": 17, "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.16-to-1.0.18/ShopManagement-1.0.16-to-1.0.18.apk", "size": 2531938}, {"fromVersionCode": 16, "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.15-to-1.0.18/ShopManagement-1.0.15-to-1.0.18.apk", "size": 2449794}, {"fromVersionCode": 15, "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.14-to-1.0.18/ShopManagement-1.0.14-to-1.0.18.apk", "size": 2662608}, {"fromVersionCode": 14, "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.13-to-1.0.18/ShopManagement-1.0.13-to-1.0.18.apk", "size": 3330553}, {"fromVersionCode": 13, "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.12-to-1.0.18/ShopManagement-1.0.12-to-1.0.18.apk", "size": 6169478}, {"fromVersionCode": 12, "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.11-to-1.0.18/ShopManagement-1.0.11-to-1.0.18.apk", "size": 6131073}, {"fromVersionCode": 11, "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.10-to-1.0.18/ShopManagement-1.0.10-to-1.0.18.apk", "size": 6192423}], "notes": {"ps": "نوی اپډیټ ۱٫۰٫۱۸: د ډولونو ډیزاین منظم شو، رنګونه او اندازې دوکاندار خپله ټاکي یا لیکي. د قرض په تاریخچه کې هر یادښت منظم ښکاري.", "fa": "به‌روزرسانی جدید 1.0.18: طراحی نوع‌ها منظم شد، رنگ‌ها و اندازه‌ها را دکاندار خودش انتخاب می‌کند یا می‌نویسد. در تاریخچه قرض هر یادداشت منظم دیده می‌شود.", "en": "New update 1.0.18: variant design organized, shopkeeper selects or writes colours and sizes himself. Khata history shows each note organized."}}
+{
+  "version": "1.0.19",
+  "versionCode": 20,
+  "apkUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.19/ShopManagement-1.0.19.apk",
+  "apkSha256": "7f492f962b39fe6d5e13e0ea1c9c19aaa8bb9989fbd6e6086264a4acbf670051",
+  "apkSize": 70667074,
+  "patchUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.12-to-1.0.19/ShopManagement-1.0.12-to-1.0.19.apk",
+  "patchFromVersionCode": 13,
+  "patchSize": 7713499,
+  "patches": [
+    {
+      "fromVersionCode": 19,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.18-to-1.0.19/ShopManagement-1.0.18-to-1.0.19.apk",
+      "size": 4741875
+    },
+    {
+      "fromVersionCode": 18,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.17-to-1.0.19/ShopManagement-1.0.17-to-1.0.19.apk",
+      "size": 4631432
+    },
+    {
+      "fromVersionCode": 17,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.16-to-1.0.19/ShopManagement-1.0.16-to-1.0.19.apk",
+      "size": 4652298
+    },
+    {
+      "fromVersionCode": 16,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.15-to-1.0.19/ShopManagement-1.0.15-to-1.0.19.apk",
+      "size": 4714685
+    },
+    {
+      "fromVersionCode": 15,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.14-to-1.0.19/ShopManagement-1.0.14-to-1.0.19.apk",
+      "size": 4669608
+    },
+    {
+      "fromVersionCode": 14,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.13-to-1.0.19/ShopManagement-1.0.13-to-1.0.19.apk",
+      "size": 4681494
+    },
+    {
+      "fromVersionCode": 13,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.12-to-1.0.19/ShopManagement-1.0.12-to-1.0.19.apk",
+      "size": 7713499
+    },
+    {
+      "fromVersionCode": 12,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.11-to-1.0.19/ShopManagement-1.0.11-to-1.0.19.apk",
+      "size": 7640673
+    },
+    {
+      "fromVersionCode": 11,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.10-to-1.0.19/ShopManagement-1.0.10-to-1.0.19.apk",
+      "size": 7558593
+    }
+  ],
+  "notes": {
+    "ps": "نوی ډیزاین: د اندازې او رنګ کړکۍ په منځ کې، منظمې او ښکلې؛ هر ډول کارډ خپل رنګ او اندازه لري؛ بټنونه د کارډونو لاندې دي؛ لږ تر لږه بیه قلف خالي پاتې کېږي، دوکاندار یې پخپله لیکي. اپ خلاص کړئ، اپډیټ پخپله راځي.",
+    "fa": "طرح جدید: پنجره‌های اندازه و رنگ در وسط، منظم و زیبا؛ هر کارت نوع رنگ و اندازه خودش را دارد؛ دکمه‌ها زیر کارت‌ها هستند؛ قفل حداقل قیمت خالی می‌ماند و دکاندار خودش می‌نویسد. برنامه را باز کنید، به‌روزرسانی خودش می‌آید.",
+    "en": "New design: size and colour windows centered, organized and beautiful; each variant card has its own colour and size; buttons below the cards; minimum-price lock stays empty for the shopkeeper to write. Open the app and the update appears by itself."
+  }
+}
