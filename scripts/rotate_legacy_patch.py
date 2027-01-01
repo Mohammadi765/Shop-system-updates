@@ -5,7 +5,7 @@ Phones on 1.0.10-1.0.16 read only the legacy fields
 (patchUrl / patchFromVersionCode / patchSize) and ignore the "patches"
 list, so that single slot can serve only one old version at a time.
 This script points the slot at the next old version on a fixed
-6-hour rotation (codes 11-17), so every old phone gets a window in
+10-minute rotation (codes 11-17), so every old phone gets a window in
 which its small patch downloads inside the app instead of the full
 APK opening in Chrome. Phones on 1.0.17+ use the "patches" list,
 which this script never changes.
@@ -30,7 +30,7 @@ VERSION_BY_CODE = {
     16: "1.0.15",
     17: "1.0.16",
 }
-INTERVAL_HOURS = 6
+INTERVAL_MINUTES = 10
 UPDATE_JSON = os.environ.get("UPDATE_JSON", "update.json")
 
 # Rotation sentence appended to each language's notes. The markers let
@@ -54,7 +54,7 @@ def pick_code(codes, now=None):
         if code not in codes:
             raise SystemExit(f"FORCE_CODE {code} has no patch entry in update.json")
         return code
-    slot = int((now if now is not None else time.time()) // (INTERVAL_HOURS * 3600))
+    slot = int((now if now is not None else time.time()) // (INTERVAL_MINUTES * 60))
     return codes[slot % len(codes)]
 
 
@@ -80,7 +80,7 @@ def main():
     data["legacyRotation"] = {
         "currentFromVersionCode": code,
         "currentFromVersion": version,
-        "intervalHours": INTERVAL_HOURS,
+        "intervalMinutes": INTERVAL_MINUTES,
         "order": codes,
     }
 
