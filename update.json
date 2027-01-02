@@ -1,17 +1,17 @@
 {
-  "version": "1.0.20",
-  "versionCode": 21,
-  "apkUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.20/ShopManagement-1.0.20.apk",
-  "apkSha256": "b36202c98d3aabf1dfc269f6f950f69c45c19ef86b4c6b65d95991947fd0ea83",
-  "apkSize": 70732662,
-  "patchUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.19-to-1.0.20/ShopManagement-1.0.19-to-1.0.20.apk",
-  "patchFromVersionCode": 20,
-  "patchSize": 4956892,
+  "version": "1.0.21",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.21/ShopManagement-1.0.21.apk",
+  "apkSha256": "0a11b52749055703d0b7571cbfb0f527436302931e474053224f006431cee1ee",
+  "apkSize": 70864110,
+  "patchUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.20-to-1.0.21/ShopManagement-1.0.20-to-1.0.21.apk",
+  "patchFromVersionCode": 21,
+  "patchSize": 7666536,
   "patches": [
     {
-      "fromVersionCode": 20,
-      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.19-to-1.0.20/ShopManagement-1.0.19-to-1.0.20.apk",
-      "size": 4956892
+      "fromVersionCode": 21,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.20-to-1.0.21/ShopManagement-1.0.20-to-1.0.21.apk",
+      "size": 7666536
     }
   ],
   "notes": {
