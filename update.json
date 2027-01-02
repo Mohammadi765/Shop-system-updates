@@ -1,22 +1,22 @@
 {
-  "version": "1.0.19",
-  "versionCode": 20,
-  "apkUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.19/ShopManagement-1.0.19.apk",
-  "apkSha256": "7f492f962b39fe6d5e13e0ea1c9c19aaa8bb9989fbd6e6086264a4acbf670051",
-  "apkSize": 70667074,
-  "patchUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.18-to-1.0.19/ShopManagement-1.0.18-to-1.0.19.apk",
-  "patchFromVersionCode": 19,
-  "patchSize": 4741875,
+  "version": "1.0.20",
+  "versionCode": 21,
+  "apkUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.20/ShopManagement-1.0.20.apk",
+  "apkSha256": "b36202c98d3aabf1dfc269f6f950f69c45c19ef86b4c6b65d95991947fd0ea83",
+  "apkSize": 70732662,
+  "patchUrl": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.19-to-1.0.20/ShopManagement-1.0.19-to-1.0.20.apk",
+  "patchFromVersionCode": 20,
+  "patchSize": 4956892,
   "patches": [
     {
-      "fromVersionCode": 19,
-      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.18-to-1.0.19/ShopManagement-1.0.18-to-1.0.19.apk",
-      "size": 4741875
+      "fromVersionCode": 20,
+      "url": "https://github.com/Mohammadi765/Shop-system-updates/releases/download/v1.0.19-to-1.0.20/ShopManagement-1.0.19-to-1.0.20.apk",
+      "size": 4956892
     }
   ],
   "notes": {
-    "ps": "نوی ډیزاین: د اندازې او رنګ کړکۍ په منځ کې، منظمې او ښکلې؛ هر ډول کارډ خپل رنګ او اندازه لري؛ بټنونه د کارډونو لاندې دي؛ لږ تر لږه بیه قلف خالي پاتې کېږي، دوکاندار یې پخپله لیکي. اپ خلاص کړئ، اپډیټ پخپله راځي.",
-    "fa": "طرح جدید: پنجره‌های اندازه و رنگ در وسط، منظم و زیبا؛ هر کارت نوع رنگ و اندازه خودش را دارد؛ دکمه‌ها زیر کارت‌ها هستند؛ قفل حداقل قیمت خالی می‌ماند و دکاندار خودش می‌نویسد. برنامه را باز کنید، به‌روزرسانی خودش می‌آید.",
-    "en": "New design: size and colour windows centered, organized and beautiful; each variant card has its own colour and size; buttons below the cards; minimum-price lock stays empty for the shopkeeper to write. Open the app and the update appears by itself."
+    "ps": "نوی اپډیټ راغلی دی. اپ خلاص کړئ، اپډیټ پخپله راځي.",
+    "fa": "به‌روزرسانی جدید آمده است. برنامه را باز کنید.",
+    "en": "New update. Open the app and it appears by itself."
   }
 }
